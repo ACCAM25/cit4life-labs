@@ -1,0 +1,17 @@
+{
+  "name": "cit4life-cidades",
+  "version": "1.0.0",
+  "description": "Cit4Life Labs | Cidades e Território: City4Life (integração urbana modular), Cidades Conscientes e Consulta Mercado Transporte.",
+  "author": {
+    "name": "Cit4Life",
+    "url": "https://www.cit4life.com"
+  },
+  "homepage": "https://www.cit4life.com",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "smart city",
+    "cidades",
+    "mobilidade",
+    "esg"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "cit4life-comercial",
+  "version": "1.0.0",
+  "description": "Cit4Life Labs | Comercial e Posicionamento: Mentor CAMPO (narrativa de autoridade), Sherlok (autoridade na negociação), Consultor de Vendas e Lead Analyzer Cit4Life.",
+  "author": {
+    "name": "Cit4Life",
+    "url": "https://www.cit4life.com"
+  },
+  "homepage": "https://www.cit4life.com",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "vendas",
+    "negociacao",
+    "posicionamento",
+    "linkedin"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "name": "cit4life-labs",
+  "owner": {
+    "name": "Cit4Life",
+    "url": "https://www.cit4life.com"
+  },
+  "metadata": {
+    "description": "Cit4Life Labs: ferramentas de IA para consultoria, estratégia, vendas, cidades e setor público, em português.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cit4life-startups",
+      "source": "./plugins/startups",
+      "description": "Startups e Investimento: Venture Lens (Venture Score de startups) e MENTOR-IA (mentoria de negócios e adoção de IA).",
+      "version": "1.0.0",
+      "category": "Startups e Investimento"
+    },
+    {
+      "name": "cit4life-estrategia",
+      "source": "./plugins/estrategia",
+      "description": "Estratégia e Negócios: Análise de Negócio e Consultor de Estratégias Empresariais (BSC, SWOT, PESTEL, OKRs, Porter).",
+      "version": "1.0.0",
+      "category": "Estratégia e Negócios"
+    },
+    {
+      "name": "cit4life-comercial",
+      "source": "./plugins/comercial",
+      "description": "Comercial e Posicionamento: Mentor CAMPO (narrativa de autoridade), Sherlok (autoridade na negociação), Consultor de Vendas e Lead Analyzer Cit4Life.",
+      "version": "1.0.0",
+      "category": "Comercial e Posicionamento"
+    },
+    {
+      "name": "cit4life-cidades",
+      "source": "./plugins/cidades",
+      "description": "Cidades e Território: City4Life (integração urbana modular), Cidades Conscientes e Consulta Mercado Transporte.",
+      "version": "1.0.0",
+      "category": "Cidades e Território"
+    },
+    {
+      "name": "cit4life-setor-publico",
+      "source": "./plugins/setor-publico",
+      "description": "Setor Público: Analista de Edital (Lei 14.133/2021) e Análise de Atestados.",
+      "version": "1.0.0",
+      "category": "Setor Público"
+    },
+    {
+      "name": "cit4life-setorial",
+      "source": "./plugins/setorial",
+      "description": "Técnico e Setorial: SmartGD (geração distribuída) e Buildr (compras para obras).",
+      "version": "1.0.0",
+      "category": "Técnico e Setorial"
+    },
+    {
+      "name": "cit4life-riscos",
+      "source": "./plugins/riscos",
+      "description": "Riscos e Mudança: Risk Intelligence Copilot (riscos de transformação e gestão de mudanças).",
+      "version": "1.0.0",
+      "category": "Riscos e Mudança"
+    }
+  ]
+}

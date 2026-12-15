@@ -1,0 +1,16 @@
+{
+  "name": "cit4life-setorial",
+  "version": "1.0.0",
+  "description": "Cit4Life Labs | Técnico e Setorial: SmartGD (geração distribuída) e Buildr (compras para obras).",
+  "author": {
+    "name": "Cit4Life",
+    "url": "https://www.cit4life.com"
+  },
+  "homepage": "https://www.cit4life.com",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "energia",
+    "geracao distribuida",
+    "construcao civil"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "cit4life-setor-publico",
+  "version": "1.0.0",
+  "description": "Cit4Life Labs | Setor Público: Analista de Edital (Lei 14.133/2021) e Análise de Atestados.",
+  "author": {
+    "name": "Cit4Life",
+    "url": "https://www.cit4life.com"
+  },
+  "homepage": "https://www.cit4life.com",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "licitacao",
+    "edital",
+    "setor publico"
+  ]
+}

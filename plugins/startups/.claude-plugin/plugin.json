@@ -1,0 +1,17 @@
+{
+  "name": "cit4life-startups",
+  "version": "1.0.0",
+  "description": "Cit4Life Labs | Startups e Investimento: Venture Lens (Venture Score de startups) e MENTOR-IA (mentoria de negócios e adoção de IA).",
+  "author": {
+    "name": "Cit4Life",
+    "url": "https://www.cit4life.com"
+  },
+  "homepage": "https://www.cit4life.com",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "startups",
+    "venture capital",
+    "mentoria",
+    "ia"
+  ]
+}

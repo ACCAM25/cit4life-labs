@@ -1,0 +1,16 @@
+{
+  "name": "cit4life-riscos",
+  "version": "1.0.0",
+  "description": "Cit4Life Labs | Riscos e Mudança: Risk Intelligence Copilot (riscos de transformação e gestão de mudanças).",
+  "author": {
+    "name": "Cit4Life",
+    "url": "https://www.cit4life.com"
+  },
+  "homepage": "https://www.cit4life.com",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "riscos",
+    "gestao de mudancas",
+    "transformacao"
+  ]
+}

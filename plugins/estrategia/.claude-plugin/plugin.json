@@ -1,0 +1,16 @@
+{
+  "name": "cit4life-estrategia",
+  "version": "1.0.0",
+  "description": "Cit4Life Labs | Estratégia e Negócios: Análise de Negócio e Consultor de Estratégias Empresariais (BSC, SWOT, PESTEL, OKRs, Porter).",
+  "author": {
+    "name": "Cit4Life",
+    "url": "https://www.cit4life.com"
+  },
+  "homepage": "https://www.cit4life.com",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "estrategia",
+    "consultoria",
+    "planejamento"
+  ]
+}
