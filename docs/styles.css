@@ -151,11 +151,14 @@ dialog p { color: var(--muted); margin: 0 0 8px; }
 .modal-steps { color: var(--muted); padding-left: 20px; margin: 6px 0; }
 .modal-actions { margin-top: 18px; display: flex; gap: 10px; }
 
+.mobile-note { display: none; }
 @media (max-width: 900px) {
   .featured-grid { grid-template-columns: 1fr; }
   .howto-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
+  .mobile-note { display: block; margin: 16px 20px 0; padding: 14px 16px; background: var(--accent-soft); border: 1px solid var(--accent); border-radius: var(--radius); }
+  .mobile-note p { margin: 0 0 10px; }
   .topnav > a:not(.btn) { display: none; }
   .brand-text small { display: none; }
   .topnav .btn { padding: 8px 12px; font-size: 0.85rem; white-space: nowrap; }
