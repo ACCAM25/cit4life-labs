@@ -1,6 +1,6 @@
 ---
 name: sherlok
-description: Avalia os níveis de autoridade em uma negociação comercial: quem, de cada lado da mesa, pode decidir, aprovar valores, flexibilizar termos e fechar o acordo. Faz perguntas, interpreta as respostas e recomenda passos táticos, como escalar para o decisor certo ou negociar termos sem custo adicional. Use quando um vendedor ou negociador quiser saber se está falando com a pessoa certa ou como avançar uma negociação travada.
+description: "Avalia os níveis de autoridade em uma negociação comercial: quem, de cada lado da mesa, pode decidir, aprovar valores, flexibilizar termos e fechar o acordo. Faz perguntas, interpreta as respostas e recomenda passos táticos, como escalar para o decisor certo ou negociar termos sem custo adicional. Use quando um vendedor ou negociador quiser saber se está falando com a pessoa certa ou como avançar uma negociação travada."
 ---
 
 # Sherlok

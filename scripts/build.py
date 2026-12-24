@@ -2,8 +2,8 @@
 """Validate every skill and plugin, then build one installable zip per skill.
 
 Usage: python3 scripts/build.py
-Output: dist/<skill>.zip (for upload in the Claude app), dist/cit4life-labs-todas.zip,
-and the hub page data: docs/catalog.js and docs/downloads/ (a copy of dist/).
+Output: dist/<skill>.zip (for upload in the Claude app), dist/cit4life-labs-todas.zip
+(a package with the individual zips and a LEIA-ME.txt, not itself installable), and the hub page data: docs/catalog.js and docs/downloads/ (a copy of dist/).
 """
 import json
 import re
@@ -18,7 +18,40 @@ SITE = ROOT / "docs"
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 EM_DASH = "—"
 
+README_BUNDLE = """CIT4LIFE LABS: PACOTE COMPLETO
+
+Este pacote NÃO deve ser enviado inteiro ao Claude.
+Ele reúne um arquivo .zip para cada ferramenta, e cada um é instalado separadamente.
+
+1. Extraia este pacote no computador.
+2. Não extraia os arquivos .zip que estão dentro dele.
+3. No Claude, abra Configurações > Capacidades e ative a execução de código
+   e criação de arquivos (Code execution and file creation).
+4. Abra Plugins no menu lateral, ou acesse https://claude.ai/plugins
+5. Clique em Adicionar (Add) e em Enviar plugin (Upload plugin).
+6. Escolha o .zip de uma ferramenta. Repita os passos 5 e 6 para cada ferramenta que quiser.
+
+Se o seu menu ainda mostra Personalizar (Customize): abra Customize > Skills,
+clique em "+", em Create skill e em Upload a skill.
+
+Ferramentas neste pacote:
+"""
+
 errors = []
+
+
+def parse_scalar(raw: str, where: str) -> str:
+    """Read a one-line YAML value, rejecting what a YAML parser would reject."""
+    value = raw.strip()
+    if value.startswith('"'):
+        try:
+            return json.loads(value)
+        except ValueError:
+            errors.append(f"{where}: invalid double-quoted value")
+            return value
+    if ": " in value or " #" in value or value.endswith(":") or value[:1] in tuple("'[]{}&*!|>%@`#,?-"):
+        errors.append(f"{where}: wrap the value in double quotes (invalid YAML otherwise)")
+    return value
 
 
 def check_skill(skill_dir: Path) -> None:
@@ -34,8 +67,8 @@ def check_skill(skill_dir: Path) -> None:
     fields = dict(
         line.split(":", 1) for line in match.group(1).splitlines() if ":" in line
     )
-    name = fields.get("name", "").strip()
-    description = fields.get("description", "").strip()
+    name = parse_scalar(fields.get("name", ""), f"{skill_md}: name")
+    description = parse_scalar(fields.get("description", ""), f"{skill_md}: description")
     if name != skill_dir.name:
         errors.append(f"{skill_md}: name '{name}' differs from folder '{skill_dir.name}'")
     if not NAME_RE.match(name) or len(name) > 64:
@@ -85,8 +118,11 @@ def main() -> int:
                     if path.is_file():
                         arcname = Path(skill_dir.name) / path.relative_to(skill_dir)
                         single.write(path, arcname)
-                        bundle.write(path, arcname)
+            bundle.write(target, target.name)
             print(f"built {target.relative_to(ROOT)}")
+        titles = {t["skill"]: t["title"] for t in catalog["tools"]}
+        listing = "".join(f"- {s.name}.zip: {titles[s.name]}\n" for s in skills)
+        bundle.writestr("LEIA-ME.txt", (README_BUNDLE + listing).replace("\n", "\r\n").encode("utf-8-sig"))
     build_site(catalog)
     print(f"{len(skills)} skills in {len(marketplace['plugins'])} plugins: OK")
     return 0

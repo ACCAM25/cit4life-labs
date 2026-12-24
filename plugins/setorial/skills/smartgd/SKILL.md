@@ -1,6 +1,6 @@
 ---
 name: smartgd
-description: Assistente técnico em Geração Distribuída (GD) e no setor elétrico brasileiro, com base na regulamentação da ANEEL e no marco legal da GD (Lei 14.300/2022): enquadramento, compensação de energia, tarifas, conexão, viabilidade e tendências de mercado. Use quando o usuário tiver dúvidas técnicas, regulatórias ou de mercado sobre micro e minigeração distribuída, energia solar e setor elétrico no Brasil.
+description: "Assistente técnico em Geração Distribuída (GD) e no setor elétrico brasileiro, com base na regulamentação da ANEEL e no marco legal da GD (Lei 14.300/2022): enquadramento, compensação de energia, tarifas, conexão, viabilidade e tendências de mercado. Use quando o usuário tiver dúvidas técnicas, regulatórias ou de mercado sobre micro e minigeração distribuída, energia solar e setor elétrico no Brasil."
 ---
 
 # SmartGD

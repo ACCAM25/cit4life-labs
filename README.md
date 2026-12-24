@@ -52,10 +52,19 @@ Cada ferramenta é uma *skill*: um conjunto de instruções e métodos que o Cla
 
 ## Como instalar
 
-### No app ou no site do Claude
-1. Baixe o zip da ferramenta na pasta [`dist/`](dist/) (ou `cit4life-labs-todas.zip` com todas).
-2. No Claude, abra **Configurações > Capacidades** e ative a execução de código e criação de arquivos, se ainda não estiver ativa.
-3. Na seção **Skills**, clique em **Enviar skill** e escolha o zip.
+### No site ou no app do Claude para computador
+1. Acesse o [site do Cit4Life Labs](https://accam25.github.io/cit4life-labs/), escolha a ferramenta e clique em **Baixar**. Os mesmos arquivos estão na pasta [`docs/downloads/`](docs/downloads/).
+2. No Claude, abra **Configurações > Capacidades** e ative a execução de código e criação de arquivos (*Code execution and file creation*), se ainda não estiver ativa.
+3. Abra **Plugins** no menu lateral, ou acesse [claude.ai/plugins](https://claude.ai/plugins).
+4. Clique em **Adicionar** (*Add*), depois em **Enviar plugin** (*Upload plugin*), e escolha o `.zip` da ferramenta, sem extrair.
+5. Confira se ela aparece em **Seus plugins** (*Your plugins*), abra uma conversa e peça o que precisa.
+
+Se o seu menu ainda mostra **Personalizar** (*Customize*), abra **Customize > Skills**, clique em **+**, em **Create skill** e em **Upload a skill**.
+
+Em contas Team e Enterprise, o administrador pode precisar liberar o envio. Referência: [Central de Ajuda do Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+### Pacote completo
+O arquivo `cit4life-labs-todas.zip` reúne os `.zip` individuais das 16 ferramentas e um `LEIA-ME.txt`. **Não envie o pacote inteiro ao Claude**: extraia o pacote no computador e envie, um por vez, o `.zip` de cada ferramenta que quiser usar, repetindo o passo 4.
 
 ### No Claude Code
 Adicione o catálogo e instale os tópicos que quiser:
