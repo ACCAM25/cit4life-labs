@@ -139,6 +139,7 @@
     else modal.setAttribute("open", "");
   }
   modal.addEventListener("click", function (e) { if (e.target === modal) modal.close(); });
+  document.getElementById("modal-help").addEventListener("click", function () { modal.close(); });
 
   document.addEventListener("click", function (e) {
     var btn = e.target.closest(".copy");

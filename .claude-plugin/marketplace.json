@@ -27,7 +27,7 @@
       "name": "cit4life-comercial",
       "source": "./plugins/comercial",
       "description": "Comercial e Posicionamento: Mentor CAMPO (narrativa de autoridade), Sherlok (autoridade na negociação), Consultor de Vendas e Lead Analyzer Cit4Life.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Comercial e Posicionamento"
     },
     {
@@ -48,7 +48,7 @@
       "name": "cit4life-setorial",
       "source": "./plugins/setorial",
       "description": "Técnico e Setorial: SmartGD (geração distribuída) e Buildr (compras para obras).",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Técnico e Setorial"
     },
     {
